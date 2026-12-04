@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safka — вёрстка концепта</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Oswald:wght@600;700&family=Marck+Script&family=Fira+Sans+Extra+Condensed:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="blocks.css">
+<script>(function(d){d.classList.add('preload','pl-wait');try{history.scrollRestoration='manual'}catch(e){}try{if(location.hash)history.replaceState(null,'',location.pathname+location.search);window.scrollTo({top:0,left:0,behavior:'instant'})}catch(e){}setTimeout(function(){d.classList.remove('preload','pl-wait')},7000)})(document.documentElement)</script>
+<noscript><style>#preloader{display:none}.preload,.pl-wait{overflow:auto}.pl-wait .header__logo{visibility:visible!important}</style></noscript>
+
+</head>
+<body>
+<div id="preloader" aria-hidden="true"><div class="pl__bg"></div><canvas class="pl__logo" width="1112" height="817"></canvas></div>
+
+<header class="header">
+  <nav class="header__nav">
+    <a href="#company">Компания</a>
+    <a href="#production">Производство</a>
+    <a href="#products">Продукция</a>
+    <a href="#knowledge">Знания</a>
+    <a href="#partners">Партнёрам</a>
+  </nav>
+  <a class="header__logo" href="/" aria-label="Safka"><img src="assets/logo.svg" width="113" height="83" alt="Safka"></a>
+  <div class="header__right">
+    <a class="header__mail" href="mailto:sales@safka.ru">sales@safka.ru</a>
+    <a class="btn btn--outline" href="#partners">Стать&nbsp;партнёром</a>
+  </div>
+</header>
+
+<main>
+  <section class="slider" id="company" aria-roledescription="слайдер">
+    <div class="slide is-active" data-slide="1">
+      <div class="slide__bg" style="background-image:url(assets/banner-1.jpg)"></div>
+      <div class="focus" data-box="61.28,38.23,11.49,33.68" data-top="495,464" data-bot="495,464" data-xv="-120" style="--o:.22"><i class="fglow"></i><i class="fv fv-l"></i><i class="fv fv-r"></i><i class="fv fv-x"></i><i class="fh fh-t"></i><i class="fh fh-b"></i></div>
+      <div class="slide__decor">
+        <i class="blob" style="left:332px;top:416px;width:604px;height:124px;background:#C0CBD0;opacity:0.8"></i>
+        <i class="blob" style="left:1340px;top:643px;width:604px;height:192px;background:#404E51;opacity:0.5"></i>
+        <i class="blob" style="left:1340px;top:0px;width:604px;height:124px;background:#C8D1D7;opacity:0.8"></i>
+        
+        
+        
+        
+        
+        
+      </div>
+    </div>
+    <div class="slide" data-slide="2">
+      <div class="slide__bg" style="background-image:url(assets/banner-2.jpg);background-size:cover;background-position:center"></div>
+      <div class="focus" data-box="53.0,21.0,11.0,28.3" data-top="full" data-fade="64.5,70" data-bot="375,584" style="--o:.18"><i class="fglow"></i><i class="fv fv-l"></i><i class="fv fv-r"></i><i class="fh fh-t"></i><i class="fh fh-b"></i></div>
+      <div class="slide__decor">
+        <i class="blob" style="left:1340px;top:0px;width:604px;height:124px;background:#fff;opacity:0.8"></i>
+        
+        
+        
+        
+        
+        
+      </div>
+    </div>
+    <div class="slide" data-slide="3">
+      <div class="slide__bg" style="background-image:url(assets/banner-3.jpg)"></div>
+      <div class="focus" data-box="72.19,34.15,12.92,31.97" data-top="138,281" data-bot="203,216" style="--o:.28"><i class="fglow"></i><i class="fv fv-l"></i><i class="fv fv-r"></i><i class="fh fh-t"></i><i class="fh fh-b"></i></div>
+      <div class="slide__shade"></div>
+      <div class="slide__decor">
+        <i class="blob" style="left:1340px;top:0px;width:604px;height:124px;background:#C8D1D7;opacity:0.8"></i>
+        
+        
+        
+        
+        
+      </div>
+    </div>
+
+    <i class="ruler ruler-h"></i><i class="ruler ruler-v"></i>
+    <div class="slider__content">
+      <div class="slider__text">
+        <h1 class="h1">Возвращаем<br>культуру<br><span>естественной  еды</span></h1>
+        <p class="slider__lead">Высокотехнологичное производство функционального питания в&nbsp;Тольятти: от&nbsp;фермы до&nbsp;полки</p>
+      </div>
+      <div class="slider__buttons">
+        <a class="btn btn--white" href="#production">Наше&nbsp;производство</a>
+        <a class="btn btn--ghost" href="#company-about">О&nbsp;компании</a>
+      </div>
+    </div>
+
+    <div class="stat">
+      <div class="stat__item is-active">
+        <div class="stat__value">1&nbsp;500&nbsp;м<sup>2</sup></div>
+        <div class="stat__label">площадь производства</div>
+        <img class="stat__icon" src="assets/stat-factory.svg" width="24" height="24" alt="">
+      </div>
+      <div class="stat__item">
+        <div class="stat__value">54</div>
+        <div class="stat__label">новых рабочих места в&nbsp;Самарской области</div>
+        <img class="stat__icon" src="assets/stat-users.svg" width="24" height="24" alt="">
+      </div>
+      <div class="stat__item">
+        <div class="stat__value">100%</div>
+        <div class="stat__label">натуральный состав без&nbsp;консервантов</div>
+        <img class="stat__icon" src="assets/stat-carrot.svg" width="24" height="24" alt="">
+      </div>
+      <div class="stat__bar" role="tablist" aria-label="Слайды">
+        <button class="is-active" role="tab" aria-label="Слайд 1"><b></b></button>
+        <button role="tab" aria-label="Слайд 2"><b></b></button>
+        <button role="tab" aria-label="Слайд 3"><b></b></button>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="mission" id="company-about">
+    <div class="mission__label">Наша&nbsp;миссия</div>
+    <p class="mission__text"><span>                        Здоровое,  функциональное
+и  на  100%  </span>натуральное  питание —
+доступно  каждому</p>
+  </section>
+
+  <section class="benefits" id="production">
+    <article class="card">
+      <h3>Производство полного цикла</h3>
+      <div class="card__icon"><img src="assets/icon-refresh.svg" width="96" height="96" alt=""></div>
+      <p>Работаем по&nbsp;цепочке от&nbsp;фермы до&nbsp;полки, производство безотходное.</p>
+    </article>
+    <article class="card">
+      <h3>Технологии мирового уровня</h3>
+      <div class="card__icon"><img src="assets/icon-globe.svg" width="96" height="96" alt=""></div>
+      <p>Инновационная технология сохраняет полезные свойства и&nbsp;срок хранения.</p>
+    </article>
+    <article class="card">
+      <h3>Контроль качества продукта</h3>
+      <div class="card__icon"><img src="assets/icon-check.svg" width="96" height="96" alt=""></div>
+      <p>Качество сырья и&nbsp;продукта контролируют системы HACCP и&nbsp;ISO&nbsp;22000.</p>
+    </article>
+    <article class="card">
+      <h3>Российское сырьё и&nbsp;продукт</h3>
+      <div class="card__icon"><img src="assets/icon-wheat.svg" width="96" height="96" alt=""></div>
+      <p>Производство полностью локализовано в&nbsp;России и&nbsp;заменяет импорт.</p>
+    </article>
+  </section>
+
+  <section class="products" id="products">
+    <div class="p3d-wrap" id="p3dWrap"><div class="p3d" id="p3d">
+      <img class="p3d__logo" src="assets/logo.svg" alt="">
+      <div id="pack3d" class="p3d__stage"></div>
+      <div class="p3d__blur"></div>
+      <h2 class="h2">Продукт</h2>
+      <div class="p3d__mid">
+      <div class="p3d__aside"><b></b><span></span></div>
+      <div class="p3d__text">
+        <h3 class="p3d__title"></h3>
+        <p class="p3d__desc"></p>
+      </div>
+      </div>
+      <div class="p3d__tabs">
+        <button class="p3d__tab is-active"><span>01.&nbsp;&nbsp;Чистота</span><i></i></button>
+        <button class="p3d__tab"><span>02.&nbsp;&nbsp;Польза</span><i></i></button>
+        <button class="p3d__tab"><span>03.&nbsp;&nbsp;Запас</span><i></i></button>
+        <button class="p3d__tab"><span>04.&nbsp;&nbsp;Скорость</span><i></i></button>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="sec why" id="why">
+    <h2 class="h2">Почему с нами&nbsp; удобно</h2>
+    <div class="bento">
+      <div class="card-w b-left">
+        <div class="t48">12 месяцев</div>
+        <div class="t32">Срок годности с&nbsp;даты производства</div>
+        <img class="packs" src="assets/packs-3.jpg" alt="">
+      </div>
+      <div class="bento__r">
+        <div class="brow brow--1">
+          <div class="card-w bc b-prod">
+            <div><div class="t48">Наше производство</div><p class="t18" style="margin-top:8px">меньше рисков по поставкам и курсу без импорта</p></div>
+            <img class="map" src="assets/map-russia.svg" alt="">
+          </div>
+          <div class="card-w bc b-days">
+            <div class="t32">5 дней</div>
+            <img class="dots" src="assets/week-dots.svg" alt="">
+            <p class="t18">от согласования заявки до отгрузки на ваш склад</p>
+          </div>
+        </div>
+        <div class="brow brow--2">
+          <div class="card-w bc b-temp">
+            <div class="t32">0…+25&nbsp;°C</div>
+            <img class="dots" src="assets/dots-temp.svg" alt="">
+            <p class="t18">хранение без холодильника</p>
+          </div>
+          <div class="card-w bc b-barcode">
+            <div class="t32">Цена с&nbsp;завода</div>
+            <img class="b-bar" src="assets/barcode.svg" alt="">
+            <p class="t18">Поставки без посредников напрямую из&nbsp;Тольятти</p>
+          </div>
+          <div class="card-w bc b-cta">
+            <div><div class="t32">Легко начать сотрудничать</div><p class="t18">Укажите свои данные</p></div>
+            <a class="btn-d" href="#partners">Оставить заявку</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec news" id="knowledge">
+    <h2 class="h2">Материалы</h2>
+    <div class="news__grid">
+      <a class="n-big" href="#knowledge">
+        <img src="assets/news-1.jpg" alt="">
+        <div class="n-big__cap">
+          <div class="n-meta"><span>3 декабря</span><i></i><span>7 минут чтения</span></div>
+          <div><h3>Три быстрых супа на&nbsp;основе куриного бульона Safka</h3><p class="t18">Рецепты на 15&nbsp;минут: рис, лапша и&nbsp;овощи с&nbsp;готовым бульоном</p></div>
+        </div>
+      </a>
+      <div class="n-col">
+        <a class="n-row" href="#knowledge"><div class="n-row__img"><img src="assets/news-2.jpg" alt=""></div><div class="n-row__tx"><div class="n-meta"><span>22 ноября</span><i></i><span>12 минут чтения</span></div><div><h3>Как подключиться к&nbsp;поставкам Safka</h3><p class="t18">Минимальный заказ, цены и&nbsp;сроки доставки, коротко и&nbsp;по&nbsp;шагам</p></div></div></a>
+        <a class="n-row" href="#knowledge"><div class="n-row__img"><img src="assets/news-3.jpg" alt=""></div><div class="n-row__tx"><div class="n-meta"><span>21 ноября</span><i></i><span>7 минут чтения</span></div><div><h3>Откуда берётся вкус: как мы готовим бульон Safka</h3><p class="t18">Шаги, из&nbsp;которых складывается вкус</p></div></div></a>
+        <a class="n-row" href="#knowledge"><div class="n-row__img"><img src="assets/news-4.jpg" alt=""></div><div class="n-row__tx"><div class="n-meta"><span>16 ноября</span><i></i><span>4 минуты чтения</span></div><div><h3>Safka открыла розничную точку в&nbsp;Тольятти</h3><p class="t18">Теперь бульон можно купить на&nbsp;месте и&nbsp;попробовать до&nbsp;покупки</p></div></div></a>
+      </div>
+    </div>
+    <div class="news__more"><a class="btn-d" href="#knowledge">Читать все новости</a></div>
+  </section>
+
+  <section class="sec faq" id="faq">
+    <div class="faq__l">
+      <h2 class="h2">Часто задаваемые вопросы</h2>
+      <p class="t32">Всё, что нужно знать, чтобы начать работать с&nbsp;Safka: условия заказа, сроки отгрузки, хранение продукта и&nbsp;документы по&nbsp;качеству</p>
+    </div>
+    <div class="faq__r">
+      <div class="q"><button class="q__h" aria-expanded="false"><span>С чего начать сотрудничество?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">Оставьте заявку на&nbsp;сайте или напишите на&nbsp;partners@safka.ru. Мы пришлём прайс, условия и&nbsp;документы на&nbsp;продукт.</p></div></div></div>
+      <div class="q is-open"><button class="q__h" aria-expanded="true"><span>Кому вы поставляете продукцию?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">Работаем с&nbsp;торговыми сетями, дистрибьюторами, ресторанами и&nbsp;кафе, магазинами и&nbsp;маркетплейсами. Бульон подходит и&nbsp;для продажи на&nbsp;полке, и&nbsp;как готовая основа для супов, соусов и&nbsp;каш на&nbsp;кухне.</p></div></div></div>
+      <div class="q"><button class="q__h" aria-expanded="false"><span>Какой минимальный заказ?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">Минимальный заказ зависит от&nbsp;региона и&nbsp;способа доставки. Точные цифры вышлем вместе с&nbsp;прайсом.</p></div></div></div>
+      <div class="q"><button class="q__h" aria-expanded="false"><span>Как быстро вы отгружаете?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">От&nbsp;согласования заявки до&nbsp;отгрузки на&nbsp;ваш склад проходит около пяти дней.</p></div></div></div>
+      <div class="q"><button class="q__h" aria-expanded="false"><span>Можно ли сначала попробовать продукт?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">Да. Напишите нам, и&nbsp;мы пришлём образцы или предложим попробовать в&nbsp;розничной точке в&nbsp;Тольятти.</p></div></div></div>
+      <div class="q"><button class="q__h" aria-expanded="false"><span>Как хранить продукт?</span><i class="q__ic"></i></button><div class="q__b"><div><p class="t18">При температуре от&nbsp;0 до&nbsp;+25&nbsp;°C, без холодильника. Срок годности — 12&nbsp;месяцев с&nbsp;даты производства.</p></div></div></div>
+    </div>
+  </section>
+
+  <section class="contacts" id="partners">
+    <img class="contacts__map" src="assets/map.jpg" alt="">
+    <div class="contacts__ymap" id="ymap"></div>
+    <div class="contacts__fade"></div>
+    <div class="pin"><img src="assets/logo.svg" alt="Safka"></div>
+    <div class="c-card">
+      <h2>Контакты</h2>
+      <dl>
+        <div><dt><a href="tel:+70000000000">+7 (000) 000-00-00</a></dt><dd>Телефон</dd></div>
+        <div><dt><a href="mailto:partners@safka.ru">partners@safka.ru</a></dt><dd>Электронная почта</dd></div>
+        <div><dt>Тольятти, ул.&nbsp;Примерная, 1</dt><dd>Адрес</dd></div>
+      </dl>
+      <a class="btn-d" href="mailto:partners@safka.ru">Написать нам</a>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot__in">
+      <img class="foot__feather" src="assets/feather.svg" alt="">
+      <div class="foot__top">
+        <div class="foot__l">
+          <img src="assets/logo.svg" alt="Safka">
+          <div><p>Для тех, кто хочет попробовать, заказать или стать партнёром</p><a class="foot__mail" href="mailto:partners@safka.ru">partners@safka.ru</a></div>
+        </div>
+        <div class="foot__cols">
+          <div class="foot__col"><h4>Навигация</h4><ul><li><a href="#products">О продукте</a></li><li><a href="#partners">Партнёрам</a></li><li><a href="#production">Производство</a></li><li><a href="#knowledge">Новости</a></li><li><a href="#partners">Контакты</a></li></ul></div>
+          <div class="foot__col"><h4>Контакты</h4><ul><li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li><li><a href="mailto:partners@safka.ru">partners@safka.ru</a></li><li><a>Тольятти, ул.&nbsp;Примерная, 1</a></li></ul><div class="foot__soc"><a class="t32" href="#">ВК&nbsp;↗</a><a class="t32" href="#">ТГ&nbsp;↗</a><a class="t32" href="#">MAX&nbsp;↗</a></div></div>
+        </div>
+      </div>
+      <div class="foot__bot"><span>© 2026 Safka. Все права защищены.</span><div class="foot__botr"><a href="#">Политика конфиденциальности</a><span>ООО «Сафка», ИНН 0000000000, ОГРН 0000000000000</span></div></div>
+    </div>
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="pack3d.js"></script>
+<script src="script.js"></script>
+<script>window.SAFKA_YMAPS_KEY="";</script>
+<script src="blocks.js"></script>
+</body>
+</html>
