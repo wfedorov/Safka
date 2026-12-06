@@ -52,7 +52,8 @@
     ['Усваивается'+NB+'на'+NB+'98%','Коллаген в'+NB+'составе усваивается на'+NB+'98%: бульон работает как'+NB+'полезная часть рациона.'],
     ['Всегда'+NB+'под рукой','Тетрапак хранится долго: пачка ждёт своего часа и'+NB+'не'+NB+'требует холодильника.'],
     ['Готово'+NB+'за'+NB+'минуту','Откройте пачку, прогрейте бульон и'+NB+'получите основу для'+NB+'любимых блюд.']];
-  function range(){var r=wrap.getBoundingClientRect(),m=wrap.offsetHeight-root.offsetHeight;return {top:window.scrollY+r.top,m:m};}
+  var baseH=0;function base(){if(!root.style.height)baseH=root.offsetHeight;return baseH||root.offsetHeight;}
+  function range(){var r=wrap.getBoundingClientRect(),m=wrap.offsetHeight-base();return {top:window.scrollY+r.top,m:m};}
   function upd(){
     var r=range(),p=Math.max(0,Math.min(1,(window.scrollY-r.top+parseFloat(getComputedStyle(root).top||0))/r.m));
     var f=p*tabs.length,i=Math.min(tabs.length-1,Math.floor(f));
@@ -63,6 +64,13 @@
     if(i===2)ab.textContent=Math.round(12*Math.min(1,u*1.6));
     if(i===3){var sec=Math.round(60*(1-Math.min(1,u*1.2)));ab.textContent=Math.floor(sec/60)+':'+('0'+sec%60).slice(-2);}
     if(window.Pack3D){Pack3D.setProgress(Math.max(0,Math.min(1,(f-.5)/(tabs.length-1))));if(Pack3D.setOut)Pack3D.setOut(1-Math.max(0,Math.min(1,(f-(tabs.length-.3))/.3)));}
+    /* в конце экран схлопывается: пустая середина уходит, следующий блок поднимается */
+    var e=Math.max(0,Math.min(1,(f-(tabs.length-.3))/.3)); root.style.setProperty('--e',e.toFixed(3));root.style.setProperty('--H0',base()+'px');
+    if(e>0){var H0=base(),h2=root.querySelector('.h2'),tb=root.querySelector('.p3d__tabs'),cs=getComputedStyle(root),
+      hf=Math.min(H0,Math.round(h2.offsetHeight+tb.offsetHeight+parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+window.innerWidth*0.07)),
+      ee=e*e*(3-2*e),h=Math.round(H0-ee*(H0-hf));
+      root.style.height=h+'px';root.style.setProperty('--hh',h+'px'); wrap.style.marginBottom=-(H0-h)+'px';}
+    else if(root.style.height){root.style.height='';root.style.removeProperty('--hh');wrap.style.marginBottom='';}
   }
   tabs.forEach(function(t,k){t.addEventListener('click',function(){var r=range();window.scrollTo({top:r.top-parseFloat(getComputedStyle(root).top||0)+r.m*(k+.5)/tabs.length,behavior:'smooth'});});});
   window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);

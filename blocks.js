@@ -220,3 +220,11 @@ document.querySelectorAll('.q').forEach(function(q){
     requestAnimationFrame(frame);
   }).catch(function(){started=true;done();});
 })();
+
+/* Тег первого экрана следует за активным слайдом */
+(function(){
+  var tg=[].slice.call(document.querySelectorAll('.slider__tag .tg')), sl=[].slice.call(document.querySelectorAll('.slide'));
+  if(!tg.length||!sl.length)return;
+  function sync(){var i=0; sl.forEach(function(s,k){if(s.classList.contains('is-active'))i=k;}); tg.forEach(function(t,k){t.classList.toggle('is-active',k===i);});}
+  sl.forEach(function(s){new MutationObserver(sync).observe(s,{attributes:true,attributeFilter:['class']});}); sync();
+})();
